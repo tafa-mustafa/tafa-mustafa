@@ -60,7 +60,7 @@
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img src="images/chiffres.svg" alt="9 projets présentés, 3 applications mobiles Flutter, 6 projets avec back-end Laravel, 136 commits sur 12 mois" />
+  <img src="images/chiffres.svg" alt="9 projets présentés, 3 applications mobiles Flutter, 6 projets avec back-end Laravel, 146 commits sur 12 mois" />
   <img src="images/langages.svg" alt="Langages : PHP 58,8 %, Dart 24,7 %, TypeScript 15,2 %, autres 1,3 %" />
 </p>
 
