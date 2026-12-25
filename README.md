@@ -60,9 +60,11 @@
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tafa-mustafa&amp;show_icons=true&amp;theme=radical&amp;hide_border=true" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tafa-mustafa&amp;layout=compact&amp;theme=radical&amp;hide_border=true" alt="Langages les plus utilisés" />
+  <img src="images/chiffres.svg" alt="9 projets présentés, 3 applications mobiles Flutter, 6 projets avec back-end Laravel, 136 commits sur 12 mois" />
+  <img src="images/langages.svg" alt="Langages : PHP 58,8 %, Dart 24,7 %, TypeScript 15,2 %, autres 1,3 %" />
 </p>
+
+<p align="center"><sub>Chiffres calculés en décembre 2026 sur les projets présentés, code privé compris.</sub></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=tafa-mustafa&amp;theme=radical&amp;hide_border=true" alt="Série de contributions" />

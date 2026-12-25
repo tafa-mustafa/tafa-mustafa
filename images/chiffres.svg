@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="175" viewBox="0 0 400 175" role="img" aria-label="9 projets présentés, 3 applications mobiles Flutter, 6 projets avec back-end Laravel, 136 commits sur 12 mois" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<rect width="400" height="175" rx="6" fill="#141321"/>
+<text x="24" y="36" font-size="18" font-weight="600" fill="#fe428e">Mes projets en chiffres</text>
+<circle cx="29" cy="63" r="4" fill="#f8d847"/><text x="44" y="68" font-size="14" font-weight="600" fill="#a9fef7">Projets présentés</text><text x="376" y="68" font-size="16" font-weight="700" text-anchor="end" fill="#a9fef7">9</text>
+<circle cx="29" cy="91" r="4" fill="#f8d847"/><text x="44" y="96" font-size="14" font-weight="600" fill="#a9fef7">Applications mobiles Flutter</text><text x="376" y="96" font-size="16" font-weight="700" text-anchor="end" fill="#a9fef7">3</text>
+<circle cx="29" cy="119" r="4" fill="#f8d847"/><text x="44" y="124" font-size="14" font-weight="600" fill="#a9fef7">Projets avec back-end Laravel</text><text x="376" y="124" font-size="16" font-weight="700" text-anchor="end" fill="#a9fef7">6</text>
+<circle cx="29" cy="147" r="4" fill="#f8d847"/><text x="44" y="152" font-size="14" font-weight="600" fill="#a9fef7">Commits sur 12 mois</text><text x="376" y="152" font-size="16" font-weight="700" text-anchor="end" fill="#a9fef7">136</text>
+</svg>
