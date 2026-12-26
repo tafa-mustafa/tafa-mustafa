@@ -1,25 +1,29 @@
-<h1 align="center">👋 Salut, moi c'est Moustapha Tene</h1>
+<p align="center">
+  <a href="https://tenetafa.lt"><img src="images/logo.svg" width="180" alt="Logo de Tafa TENE" /></a>
+</p>
+
+<h1 align="center">Moustapha TENE</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=FE428E&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=D%C3%A9veloppeur%20mobile%20et%20back-end;Flutter%2C%20Laravel%20et%20Next.js;Bas%C3%A9%20%C3%A0%20Dakar%2C%20S%C3%A9n%C3%A9gal" alt="Développeur mobile et back-end, Flutter, Laravel et Next.js, basé à Dakar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=38B6F1&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=D%C3%A9veloppeur%20mobile%20et%20back-end;Flutter%2C%20Laravel%20et%20Next.js;Bas%C3%A9%20%C3%A0%20Dakar%2C%20S%C3%A9n%C3%A9gal" alt="Développeur mobile et back-end, Flutter, Laravel et Next.js, basé à Dakar" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tafa-mustafa&amp;label=Visites%20du%20profil&amp;color=fe428e&amp;style=flat" alt="Visites du profil" />
+  <img src="https://komarev.com/ghpvc/?username=tafa-mustafa&amp;label=Visites%20du%20profil&amp;color=38B6F1&amp;style=flat" alt="Visites du profil" />
 </p>
 
-<p align="center">🌐 <a href="https://tenetafa.lt">tenetafa.lt</a></p>
+<p align="center"><a href="https://tenetafa.lt">tenetafa.lt</a></p>
 
-## 🚀 Projets phares
+## Projets phares
 
 | Projet | Ce que c'est | Technologies |
 |---|---|---|
-| **Pulseo** | Plateforme de sondages et de mesure d'audience pour le Sénégal et l'Afrique francophone | Next.js, TypeScript, Laravel, MySQL, Stripe |
-| **SaveMeal** | Application mobile contre le gaspillage alimentaire : paniers, commandes et livraison | Flutter, Dart |
-| **Imame** | Application d'écoute des prédications de l'imam Aboubacar Diankha, avec son API et son espace d'administration | Flutter, Firebase, Laravel, Filament |
-| **Noor Quran** | API du Coran : sourates, versets, recherche, favoris et signets | Laravel, PHP |
+| **[Pulseo](https://pulseo.info)** | Plateforme de sondages et de mesure d'audience pour le Sénégal et l'Afrique francophone | Next.js, TypeScript, Laravel, MySQL, Stripe |
+| **[SaveMeal](https://apps.apple.com/sn/app/savemeal/id6822090159)** | Application mobile contre le gaspillage alimentaire : paniers, commandes et livraison | Flutter, Dart |
+| **[Imame](https://imame.tenetafa.lt)** | Application d'écoute des prédications de l'imam Aboubacar Diankha, avec son API et son espace d'administration | Flutter, Firebase, Laravel, Filament |
+| **[Noor Quran](https://quran.tenetafa.lt)** | API du Coran : sourates, versets, recherche, favoris et signets | Laravel, PHP |
 
-## 📦 Autres projets
+## Autres projets
 
 | Projet | Ce que c'est | Technologies |
 |---|---|---|
@@ -31,7 +35,7 @@
 
 *Les projets sans lien ont un code privé. Je les présente volontiers sur demande.*
 
-## 🛠️ Compétences
+## Compétences
 
 **Frontend et mobile**
 
@@ -57,7 +61,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## 📊 Statistiques GitHub
+## Statistiques GitHub
 
 <p align="center">
   <img src="images/chiffres.svg" alt="9 projets présentés, 3 applications mobiles Flutter, 6 projets avec back-end Laravel, 146 commits sur 12 mois" />
@@ -67,5 +71,5 @@
 <p align="center"><sub>Chiffres calculés en décembre 2026 sur les projets présentés, code privé compris.</sub></p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tafa-mustafa&amp;theme=radical&amp;hide_border=true" alt="Série de contributions" />
+  <img src="https://streak-stats.demolab.com?user=tafa-mustafa&amp;hide_border=true&amp;background=0B0B0C&amp;ring=38B6F1&amp;fire=38B6F1&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=38B6F1&amp;sideLabels=38B6F1&amp;dates=DDF2FD&amp;stroke=38B6F1" alt="Série de contributions" />
 </p>
